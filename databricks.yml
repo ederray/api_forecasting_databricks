@@ -1,0 +1,20 @@
+# This is a Databricks asset bundle definition for api_forecasting_databricks.
+# The Databricks extension requires databricks.yml configuration file.
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+
+bundle:
+  name: api_forecasting_databricks
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-45e6a3d3-64aa.cloud.databricks.com
+      file_path: /Workspace/Users/eder.ray@gmail.com/api_forecasting_databricks
+
+  ## Optionally, there could be 'staging' or 'prod' targets here.
+  #
+  # prod:
+  #   workspace:
+  #     host: https://dbc-45e6a3d3-64aa.cloud.databricks.com
